@@ -1,0 +1,36 @@
+{
+  "name": "codex-desktop-to-cli",
+  "version": "0.1.0",
+  "description": "Launch Codex CLI by the name of a local project saved in Codex Desktop on Windows.",
+  "license": "MIT",
+  "bin": {
+    "codex-desktop-to-cli": "bin/codex-desktop-to-cli.cjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "test": "node --test test/launcher.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "win32"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Junqiu-An/codex-desktop-to-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Junqiu-An/codex-desktop-to-cli/issues"
+  },
+  "keywords": [
+    "codex",
+    "cli",
+    "windows",
+    "project-launcher"
+  ]
+}
