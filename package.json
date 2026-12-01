@@ -1,6 +1,6 @@
 {
   "name": "codex-desktop-to-cli",
-  "version": "0.1.2",
+  "version": "0.1.0",
   "description": "Launch Codex CLI by the name of a local project saved in Codex Desktop on Windows.",
   "license": "MIT",
   "bin": {
