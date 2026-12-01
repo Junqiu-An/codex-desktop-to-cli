@@ -1,10 +1,12 @@
 {
   "name": "codex-desktop-to-cli",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Launch Codex CLI by the name of a local project saved in Codex Desktop on Windows.",
   "license": "MIT",
   "bin": {
-    "codex-desktop-to-cli": "bin/codex-desktop-to-cli.cjs"
+    "codex-desktop-to-cli": "bin/codex-desktop-to-cli.cjs",
+    "codex-d2c": "bin/codex-desktop-to-cli.cjs",
+    "cd2c": "bin/codex-desktop-to-cli.cjs"
   },
   "files": [
     "bin/",
